@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# run outputs
+/scratch/
+/paper_out/
+code/part_2_probe/results/
+code/part_2_probe/slurm_logs/
+code/part_2_probe/shared_scale/results/
+
+# local benchmark files (too large for git)
+code/datasets_1/*
+!code/datasets_1/README.md
